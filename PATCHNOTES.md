@@ -1,0 +1,104 @@
+# Patchnotes
+
+## 0.11.1
+
+- Uhr und Akku oben am Rand sind auch auf älteren Geräten gut zu lesen.
+- Ist ein Baustein von Android zu alt, sagt dir die App jetzt, was zu tun ist, statt weiß zu bleiben.
+
+## 0.11.0
+
+- Die App sieht selbst nach neuen Versionen und zeigt sie auf der Theke an.
+- Neue Versionen lassen sich mit einem Tipp laden und installieren.
+- In den Einstellungen steht unter „Updates“, was neu ist. Dort lässt sich die Suche auch abschalten.
+- Wer mag, teilt gute Kaffees anonym und bekommt dafür bessere Startwerte. Zu finden in den Einstellungen unter „Gemeinsam lernen“.
+
+## 0.10.1
+
+- Volle Regalfächer klappen nach zwei Brettern ein.
+
+## 0.10.0
+
+- Virtuelles Regal: Maschinen, Mühlen, Bohnen und Zubehör stehen zum Antippen im Regal.
+- Wer lieber eine Liste mag, stellt in den Einstellungen um.
+
+## 0.9.1
+
+- Siebträger: Nasentiefe eintragen, die Breite samt Nasen rechnet die App aus.
+
+## 0.9.0
+
+- Siebträgerkatalog mit Maßen.
+
+## 0.8.0
+
+- Körbe und Einleger verwalten, dazu ein Korbfinder.
+- Wassertest mit und ohne Siebträger.
+
+## 0.7.5
+
+- Der Assistent lässt sich wieder scrollen.
+
+## 0.7.4
+
+- Bekannte Macken für alle Maschinen im Katalog geprüft und ergänzt.
+
+## 0.7.3
+
+- Merkzettel für die Werte, die du an der Maschine einstellst.
+
+## 0.7.2
+
+- Hinweis, wenn sich die Milchzeit an der Maschine von selbst verstellt.
+
+## 0.7.1
+
+- „Milk-based“ der Patbrela ergänzt, dazu Notizen zu Eigenheiten der Maschine.
+
+## 0.7.0
+
+- Maschinen-Konfigurator und neuer Reiter „Assistent“.
+
+## 0.6.0
+
+- Ablauf der Maschine anlegen und mit einem einzigen Knopf einmessen.
+
+## 0.5.1
+
+- Eigene Einmess-Ansichten je Getränk.
+- Puck trägt Arbeitskleidung.
+
+## 0.5.0
+
+- Maschine einmessen, Single und Double getrennt, Milchzeiten.
+
+## 0.4.0
+
+- Kompaktes Brühen ohne lange Anleitung, „Neue Probe“ und Verlauf.
+
+## 0.3.2
+
+- Getränke ein- und ausblenden.
+
+## 0.3.1
+
+- Viel mehr Bohnen im Katalog und eine bessere Suche.
+
+## 0.3.0
+
+- Geführte Zubereitung nach der Bedienungsanleitung deiner Maschine.
+
+## 0.2.2
+
+- Ein falsch gewähltes Gerät lässt sich über die Suche austauschen.
+
+## 0.2.1
+
+- Einstellungen bleiben erhalten, wenn du die Schrittzahl der Mühle änderst.
+
+## 0.2.0
+
+- Geräte genau eintragen und nachträglich bearbeiten.
+
+## 0.1.0
+
+- Die erste Beta.

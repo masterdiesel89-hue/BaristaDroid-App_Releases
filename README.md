@@ -6,6 +6,8 @@ Android-App, die beim Umgang mit der Siebträgermaschine hilft. Hier liegen nur 
 
 Beta-Version: Beim ersten Mal fragt Android, ob dein Browser Apps installieren darf. Ab dann meldet sich die App selbst, wenn es etwas Neues gibt.
 
+Was sich geändert hat, steht in den [Patchnotes](PATCHNOTES.md).
+
 ## Dateien
 
 - `version.json`: neueste Fassung mit Prüfsumme und Neuigkeiten. Die App liest diese Datei, wenn sie nach Updates sieht.
