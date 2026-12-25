@@ -1,6 +1,6 @@
 {
   // Liegt im Hauptordner, damit Cloudflare die Sammelstelle ohne weitere Einstellungen findet
-  "name": "baristadroid-empfang",
+  "name": "baristadroid-app-releases",
   "main": "empfang/src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
