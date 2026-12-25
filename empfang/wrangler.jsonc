@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "baristadroid-empfang",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Keine Protokolle: Darin stünden sonst IP-Adressen
+  "observability": { "enabled": false },
+  "durable_objects": { "bindings": [{ "name": "SAMMLUNG", "class_name": "Sammlung" }] },
+  "exports": { "Sammlung": { "type": "durable-object", "storage": "sqlite" } }
+}
