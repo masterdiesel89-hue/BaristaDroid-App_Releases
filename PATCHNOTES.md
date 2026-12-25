@@ -1,5 +1,10 @@
 # Patchnotes
 
+## 0.12.1
+
+- Korrektur zu 0.12.0: Eine ältere Messung mit langer Preinfusion wird jetzt richtig auf eine kürzere umgerechnet.
+- Das neue Einmessen mit Sprühen, erstem Tropfen und Nachlauf steht unter 0.12.0 bei „Alle Patchnotes“.
+
 ## 0.12.0
 
 - Einmessen neu aufgeteilt: nur Wasser oder mit gefülltem Siebträger, jeweils mit und ohne Preinfusion. Nach jeder Messung geht es mit der nächsten offenen weiter.
@@ -7,7 +12,7 @@
 - Zusätzlich lassen sich stoppen: nur Pumpe, Wasserstoß, Pumpe aus und Wassernachlauf.
 - Mit Kaffee stoppst du den ersten Tropfen, Pumpe aus und den letzten Tropfen. Daraus schätzt die App, ob die Preinfusion das Pulver nur annässt oder ganz durchnässt.
 - Heiße Milch: Der Ablauf des Aufschäumers lässt sich genauso stoppen, mit Luft am Anfang, Nachlauf und Dampfstoß.
-- Patbrela CM010: Der Ablauf ist schon voreingestellt. Je Sekunde Preinfusion kommen an der Maschine 2 Sekunden Zeit dazu, das rechnet die App jetzt mit ein. Frühere Proben und Rezepte werden angepasst, die Zeit an der Maschine bleibt dabei gleich.
+- Patbrela CM010: Der Ablauf ist schon voreingestellt. Je Sekunde Preinfusion kommen an der Maschine 2 Sekunden Zeit dazu, das rechnet die App jetzt mit ein. Frühere Proben werden umgerechnet. Gut bewertete Rezepte behalten ihre Zeit an der Maschine, neue Vorschläge mit Preinfusion fallen länger aus.
 - Andere Maschinen: Im Konfigurator lässt sich angeben, ob und wie stark die Zeit mit der Preinfusion mitwandert.
 
 ## 0.11.1
