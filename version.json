@@ -1,0 +1,12 @@
+{
+  "version": "0.11.1",
+  "code": 24,
+  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.11.1.apk",
+  "sha256": "bda6cf59734f971ee24a1b3ce53ee313f4081b171e1990710e964e95dcd1f566",
+  "size": 5606684,
+  "date": "2026-12-25",
+  "notes": [
+    "Uhr und Akku oben am Rand sind auch auf älteren Geräten gut zu lesen.",
+    "Ist ein Baustein von Android zu alt, sagt dir die App jetzt, was zu tun ist, statt weiß zu bleiben."
+  ]
+}
