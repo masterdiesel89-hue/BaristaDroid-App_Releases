@@ -1,5 +1,25 @@
 # Patchnotes
 
+## 0.14.7
+
+- Neuer Bereich Shopping: Maschinen, Mühlen, Siebträger und Körbe an einem Ort. Günstige stehen zuerst, ein Budget und Wünsche wie „Mühle eingebaut“ grenzen die Liste ein.
+- Zu den Maschinen und vielen Mühlen gibt es einen Richtpreis mit Prüfdatum und Quelle. Der Knopf „Heutiger Preis bei idealo“ sucht genau dieses Gerät im Preisvergleich.
+- Siebträger und Körbe zeigen jetzt, was Käufer berichten. „Von Käufern bestätigt“ heißt: Mindestens zwei Käufer benutzen genau diesen Artikel an genau dieser Maschine. Jeder Bericht hat einen Link.
+- Die Bestätigung gilt für eine bestimmte Artikelnummer von Amazon (ASIN), denn andere Ausführungen derselben Marke können andere Nasen haben. Im Shopping kannst du auch eine ASIN oder einen Amazon-Link einfügen.
+- Auch Fehlkäufe stehen dabei: Was bei Käufern nicht passte oder klemmte, ist gekennzeichnet.
+- Bei jedem Preis steht, wann er zuletzt geprüft wurde. Danach kann er sich geändert haben oder der Artikel weg sein. Hast du selbst nachgesehen, trag es ein, das geht vor.
+- Auch Bohnen stehen jetzt im Shopping. Du wählst 100 % Arabica, Mischung oder Robusta, bei Mischungen auch den Anteil, dazu die Röstung. Die Suche findet Marke, Sorte, Geschmack und Land.
+- Bohnen sind nach dem Geschmack der Person sortiert. „Ähnlich wie“ zeigt Sorten, die deiner Bohne nahe kommen. Ist ein Anteil nur geschätzt, steht das dabei.
+- Bohnen haben jetzt einen Kilopreis mit Packung, Laden, Link und Prüfdatum. Du kannst eine Preisgrenze je Kilo setzen und nach günstig oder teuer sortieren. Dazu steht da, was die Bohnen für einen doppelten Espresso kosten. Über 700 Sorten haben schon einen Preis. Kommt er aus einem Preisportal oder aus dem Ausland, steht das dabei.
+- Filter nach Laden: Aldi, Lidl, Netto, Penny, Rewe, dm und viele mehr. Eigenmarken stehen fest bei ihrem Laden. Große Marken zeigt die App dort auf Wunsch als „vermutlich“.
+- Filter nach Geschmack: Schokolade, Nuss, Karamell, Beeren, Zitrus, blumig, würzig, röstig oder mild. Dazu Röstung, Espresso oder Filterkaffee, ohne Koffein, Bio und Saisonware.
+- Strichcode scannen: Kamera auf die Packung, ein Foto oder die Nummer eintippen. Die App zeigt, was sie über die Bohne weiß. Unbekannte Nummern kannst du online nachschlagen oder selbst zuordnen, dann kennt sie die App beim nächsten Mal.
+- „Was steckt drin?“ zeigt je Bohne Arabica und Robusta, Herkunft, Aufbereitung, Röstung und Koffein. Bei jeder Zeile siehst du, ob sie belegt, geschätzt oder gar nicht angegeben ist.
+- Im Laden gesehen? Trag Laden, Preis und Inhalt ein. Deine Angabe geht vor.
+- Vergleich: Merk dir zwei oder drei Bohnen, Maschinen oder Mühlen und sieh nur die Unterschiede nebeneinander. Bei Bohnen steht auch, worin sie sich von deiner aktuellen unterscheiden.
+- Bei fast 200 Bohnen ist jetzt belegt, ob Robusta drin ist. Rund 30 waren vorher falsch eingeschätzt.
+- Zubehör lässt sich auch für Maschinen ansehen, die du noch nicht hast.
+
 ## 0.14.6
 
 - Jede Probe beginnt jetzt mit einem frischen Vergleich aller bisherigen Proben. Dieselbe Kombination kommt nicht noch einmal. Bisher ging der Rat verloren, wenn man ihn nicht übernommen hat.
