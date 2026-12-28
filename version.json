@@ -1,27 +1,14 @@
 {
-  "version": "0.14.7",
-  "code": 39,
-  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.14.7.apk",
-  "sha256": "7cc89cf7bb29dd2d9f1644a5a6670b9057e7ebf947c6f1a5a410645b7611bb0b",
-  "size": 5876980,
+  "version": "0.14.8",
+  "code": 40,
+  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.14.8.apk",
+  "sha256": "ff86f35e0acb029c525099182f1d5da7d2075f4edfae7a1ed7770d4d90fa48f0",
+  "size": 5878640,
   "date": "2026-12-28",
   "notes": [
-    "Neuer Bereich Shopping: Maschinen, Mühlen, Siebträger und Körbe an einem Ort. Günstige stehen zuerst, ein Budget und Wünsche wie „Mühle eingebaut“ grenzen die Liste ein.",
-    "Zu den Maschinen und vielen Mühlen gibt es einen Richtpreis mit Prüfdatum und Quelle. Der Knopf „Heutiger Preis bei idealo“ sucht genau dieses Gerät im Preisvergleich.",
-    "Siebträger und Körbe zeigen jetzt, was Käufer berichten. „Von Käufern bestätigt“ heißt: Mindestens zwei Käufer benutzen genau diesen Artikel an genau dieser Maschine. Jeder Bericht hat einen Link.",
-    "Die Bestätigung gilt für eine bestimmte Artikelnummer von Amazon (ASIN), denn andere Ausführungen derselben Marke können andere Nasen haben. Im Shopping kannst du auch eine ASIN oder einen Amazon-Link einfügen.",
-    "Auch Fehlkäufe stehen dabei: Was bei Käufern nicht passte oder klemmte, ist gekennzeichnet.",
-    "Bei jedem Preis steht, wann er zuletzt geprüft wurde. Danach kann er sich geändert haben oder der Artikel weg sein. Hast du selbst nachgesehen, trag es ein, das geht vor.",
-    "Auch Bohnen stehen jetzt im Shopping. Du wählst 100 % Arabica, Mischung oder Robusta, bei Mischungen auch den Anteil, dazu die Röstung. Die Suche findet Marke, Sorte, Geschmack und Land.",
-    "Bohnen sind nach dem Geschmack der Person sortiert. „Ähnlich wie“ zeigt Sorten, die deiner Bohne nahe kommen. Ist ein Anteil nur geschätzt, steht das dabei.",
-    "Bohnen haben jetzt einen Kilopreis mit Packung, Laden, Link und Prüfdatum. Du kannst eine Preisgrenze je Kilo setzen und nach günstig oder teuer sortieren. Dazu steht da, was die Bohnen für einen doppelten Espresso kosten. Über 700 Sorten haben schon einen Preis. Kommt er aus einem Preisportal oder aus dem Ausland, steht das dabei.",
-    "Filter nach Laden: Aldi, Lidl, Netto, Penny, Rewe, dm und viele mehr. Eigenmarken stehen fest bei ihrem Laden. Große Marken zeigt die App dort auf Wunsch als „vermutlich“.",
-    "Filter nach Geschmack: Schokolade, Nuss, Karamell, Beeren, Zitrus, blumig, würzig, röstig oder mild. Dazu Röstung, Espresso oder Filterkaffee, ohne Koffein, Bio und Saisonware.",
-    "Strichcode scannen: Kamera auf die Packung, ein Foto oder die Nummer eintippen. Die App zeigt, was sie über die Bohne weiß. Unbekannte Nummern kannst du online nachschlagen oder selbst zuordnen, dann kennt sie die App beim nächsten Mal.",
-    "„Was steckt drin?“ zeigt je Bohne Arabica und Robusta, Herkunft, Aufbereitung, Röstung und Koffein. Bei jeder Zeile siehst du, ob sie belegt, geschätzt oder gar nicht angegeben ist.",
-    "Im Laden gesehen? Trag Laden, Preis und Inhalt ein. Deine Angabe geht vor.",
-    "Vergleich: Merk dir zwei oder drei Bohnen, Maschinen oder Mühlen und sieh nur die Unterschiede nebeneinander. Bei Bohnen steht auch, worin sie sich von deiner aktuellen unterscheiden.",
-    "Bei fast 200 Bohnen ist jetzt belegt, ob Robusta drin ist. Rund 30 waren vorher falsch eingeschätzt.",
-    "Zubehör lässt sich auch für Maschinen ansehen, die du noch nicht hast."
+    "Shopping ist klarer gegliedert. Oben wählst du den Bereich: Maschinen, Mühlen, Bohnen oder Zubehör. Der gewählte Reiter geht in die Seite über.",
+    "Die Unterauswahl steht in einem eigenen Kasten, zum Beispiel „Alle, Mit Siebträger, Vollautomat“. Budget, Wünsche und Filter sind darin durch Linien getrennt.",
+    "Die Ergebnisse beginnen unter einer Linie mit eigener Überschrift, zum Beispiel „162 Maschinen“. Bei Bohnen steht die Sortierung direkt daneben.",
+    "Siebträger und Körbe findest du jetzt zusammen unter Zubehör. So steht „Siebträger“ nicht mehr zweimal untereinander."
   ]
 }

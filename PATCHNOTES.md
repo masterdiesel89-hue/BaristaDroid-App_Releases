@@ -1,5 +1,12 @@
 # Patchnotes
 
+## 0.14.8
+
+- Shopping ist klarer gegliedert. Oben wählst du den Bereich: Maschinen, Mühlen, Bohnen oder Zubehör. Der gewählte Reiter geht in die Seite über.
+- Die Unterauswahl steht in einem eigenen Kasten, zum Beispiel „Alle, Mit Siebträger, Vollautomat“. Budget, Wünsche und Filter sind darin durch Linien getrennt.
+- Die Ergebnisse beginnen unter einer Linie mit eigener Überschrift, zum Beispiel „162 Maschinen“. Bei Bohnen steht die Sortierung direkt daneben.
+- Siebträger und Körbe findest du jetzt zusammen unter Zubehör. So steht „Siebträger“ nicht mehr zweimal untereinander.
+
 ## 0.14.7
 
 - Neuer Bereich Shopping: Maschinen, Mühlen, Siebträger und Körbe an einem Ort. Günstige stehen zuerst, ein Budget und Wünsche wie „Mühle eingebaut“ grenzen die Liste ein.

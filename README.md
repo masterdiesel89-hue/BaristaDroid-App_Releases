@@ -2,7 +2,7 @@
 
 Android-App, die beim Umgang mit der Siebträgermaschine hilft. Hier liegen nur die fertige App und die Sammelstelle für anonyme Kaffeewerte, nicht der Quelltext der App.
 
-**[Version 0.14.7 herunterladen](https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.14.7.apk)** (ab Android 8)
+**[Version 0.14.8 herunterladen](https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.14.8.apk)** (ab Android 8)
 
 Beta-Version: Beim ersten Mal fragt Android, ob dein Browser Apps installieren darf. Ab dann meldet sich die App selbst, wenn es etwas Neues gibt.
 
