@@ -1,12 +1,19 @@
 {
-  "version": "0.12.1",
-  "code": 26,
-  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.12.1.apk",
-  "sha256": "13404fc3230c928e7c3044b4604cf6bca1b8ecdb448b8ac459368b417d2ae27a",
-  "size": 5615336,
-  "date": "2026-12-25",
+  "version": "0.14.6",
+  "code": 38,
+  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.14.6.apk",
+  "sha256": "4b4e039cfc8c030a26fa41de780bc64e14b3a0b4c2a4d554d22509a4662d8fd5",
+  "size": 5776560,
+  "date": "2026-12-28",
   "notes": [
-    "Korrektur zu 0.12.0: Eine ältere Messung mit langer Preinfusion wird jetzt richtig auf eine kürzere umgerechnet.",
-    "Das neue Einmessen mit Sprühen, erstem Tropfen und Nachlauf steht unter 0.12.0 bei „Alle Patchnotes“."
+    "Jede Probe beginnt jetzt mit einem frischen Vergleich aller bisherigen Proben. Dieselbe Kombination kommt nicht noch einmal. Bisher ging der Rat verloren, wenn man ihn nicht übernommen hat.",
+    "Fertig ist ein Kaffee erst, wenn er rund ist und 5 Sterne hat. In allen anderen Fällen ändert die App beim nächsten Mal von selbst etwas. „Übernehmen“ und „So lassen“ gibt es nicht mehr.",
+    "Vor dem Start siehst du, was sich gegenüber der letzten Probe ändert und warum. Passt dir das nicht, tipp auf „Lieber etwas anderes ändern“ oder „Noch einmal wie zuletzt“.",
+    "Ist rund um den besten Kaffee alles probiert, sagt die App das und hört auf.",
+    "Die Menge in der Tasse bleibt, wie sie zur Kaffeeart gehört. Kräftiger geht mit einem Ristretto, milder mit einem Lungo. Beide stellst du mit eigenen Proben ein.",
+    "Auf der Theke steht dein bester Kaffee ab 4 Sternen. Gibt es noch keinen, steht dort der nächste Vorschlag.",
+    "Werte, die du selbst änderst, gelten bis zur nächsten Probe.",
+    "Der Rat nach einer Probe öffnet sich jetzt oben und nicht mehr mitten auf der Seite.",
+    "Beim Vollautomaten gilt das alles genauso."
   ]
 }

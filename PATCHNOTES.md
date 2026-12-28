@@ -1,5 +1,139 @@
 # Patchnotes
 
+## 0.14.6
+
+- Jede Probe beginnt jetzt mit einem frischen Vergleich aller bisherigen Proben. Dieselbe Kombination kommt nicht noch einmal. Bisher ging der Rat verloren, wenn man ihn nicht übernommen hat.
+- Fertig ist ein Kaffee erst, wenn er rund ist und 5 Sterne hat. In allen anderen Fällen ändert die App beim nächsten Mal von selbst etwas. „Übernehmen“ und „So lassen“ gibt es nicht mehr.
+- Vor dem Start siehst du, was sich gegenüber der letzten Probe ändert und warum. Passt dir das nicht, tipp auf „Lieber etwas anderes ändern“ oder „Noch einmal wie zuletzt“.
+- Ist rund um den besten Kaffee alles probiert, sagt die App das und hört auf.
+- Die Menge in der Tasse bleibt, wie sie zur Kaffeeart gehört. Kräftiger geht mit einem Ristretto, milder mit einem Lungo. Beide stellst du mit eigenen Proben ein.
+- Auf der Theke steht dein bester Kaffee ab 4 Sternen. Gibt es noch keinen, steht dort der nächste Vorschlag.
+- Werte, die du selbst änderst, gelten bis zur nächsten Probe.
+- Der Rat nach einer Probe öffnet sich jetzt oben und nicht mehr mitten auf der Seite.
+- Beim Vollautomaten gilt das alles genauso.
+
+## 0.14.5
+
+- Sauer oder bitter hat jetzt neun Stufen: von „sehr sauer“ über „eine Spur sauer“ bis „sehr bitter“, in der Mitte „rund“. Deine bisherigen Bewertungen bleiben gleich.
+- Der Ratgeber nutzt die feineren Stufen: Wird es auch nur eine Spur besser, macht er in dieser Richtung weiter. Bei „eine Spur“ und „etwas“ beginnt er mit der Temperatur, ab „deutlich“ mit dem Mahlgrad.
+- Die Sterne zählen beim Siebträger jetzt mehr: Hatte ein Kaffee davor mehr Sterne, geht der Ratgeber zu dessen Werten zurück und probiert von dort etwas anderes. Bisher ging es vom letzten Kaffee aus weiter. Beim Vollautomaten war das schon so.
+- Verglichen werden nur Kaffees der letzten vier Tage, bei denen die Menge stimmte und nichts gestört war.
+- Unter den Sternen steht bei einer Probe, was deine Bewertung bewirkt.
+- Statt „Adstringent, trocken“ steht jetzt auch für Profis: „Er macht den Mund pelzig und trocken, wie Schwarztee, der zu lange gezogen hat“.
+
+## 0.14.4
+
+- Drip Coffee: Was du bei einer Sorte an Grenzen eingetragen und geprüft hast, gilt jetzt für alle vier. Du musst nichts mehrfach eintragen.
+- Weicht eine Sorte doch ab, trägst du es nur dort ein. Die anderen bleiben, wie sie sind.
+- Der Hinweis zur Minus-Taste steht im Merkzettel nur noch einmal, für alle Drip-Sorten zusammen.
+
+## 0.14.3
+
+- Drip Coffee ist beim Einmessen eine eigene Kachel, zwischen „Kaffee mit Milch“ und „Heiße Milch“. Damit sind es vier Gruppen, wie die vier Tasten an deiner Maschine.
+- Darunter wählst du nur noch die Sorte: Classic, Rich, Over Ice oder Cold Brew.
+- Unter Assistenten gibt es „Drip Coffee einmessen“ mit dem Stand, wie viele Sorten schon gemessen sind.
+- Auch bei „Alle Messungen“ und bei den Programmen der Maschine steht Drip Coffee für sich.
+
+## 0.14.2
+
+- Fehler behoben: Beim Einmessen nur mit Wasser fragte die App trotzdem nach dem Kaffee und ließ sich nicht speichern. Jetzt reicht jeder Baustein, in dem Wasser kommt, auch wenn es nur sprüht oder stößt.
+- Nach einer Wassermessung springt die Auswahl nicht mehr von selbst auf „Mit Kaffee“.
+- Drip Classic, Rich, Over Ice und Cold Brew sind jetzt vier eigene Programme, mit eigenen Werten, Grenzen und Messungen. Was du bisher bei Drip eingetragen hast, steht bei Classic.
+- Hast du zwei Sorten mit Wasser gemessen, zeigt eine Tabelle, wie lange sie laufen, wie lange davon Wasser kommt und wie viel es ist.
+- Drip und Cold Pressed zählen beim Einmessen nur für sich. Eine Espresso-Messung gilt dort nicht mehr als erledigt.
+- Kommt das Wasser in vielen Schüben, zählen alle zusammen zum Bezug. Das Ergebnis nennt Anzahl und Summe statt einer langen Liste.
+- Für lange Programme reicht eine Tonaufnahme, die App wertet gut sechs Minuten aus.
+
+## 0.14.1
+
+- Messen mit Kaffee: Pumpe, Kaffee und Milch haben jetzt je eine eigene Spur. Die Pumpe läuft ja schon, bevor der erste Tropfen kommt, und nach dem Abschalten läuft es noch weiter.
+- Meist reichen zwei Tipps: „Kaffee ab hier“ beim ersten Tropfen, „Ende hier“ beim letzten. Die Pumpe hört die App selbst heraus, ab ihrem Abschalten zählt es als Nachlauf. Mit „Nachlauf ab hier“ legst du die Grenze selbst fest.
+- Bei Kaffee mit Milch gilt dasselbe für beide Ausläufe einzeln, auch wenn sie gleichzeitig laufen.
+- Die App zeigt, wie lange der Kaffee nach dem Anlaufen der Pumpe braucht und wie lange er nachläuft. Wie weit das Pulver durchnässt war, erkennt sie damit genauer.
+- Ohne Siebträger bleibt es bei einem Band. Hast du so schon gemessen, steht die Pumpe beim Eintragen von Hand gleich an der richtigen Stelle.
+- Video, Band und Knöpfe passen jetzt zusammen auf den Bildschirm.
+
+## 0.14.0
+
+- Einmessen mit Video: Den ganzen Ablauf filmen, die App hört die Pumpe heraus und setzt die Bausteine von selbst an ihren Platz. Danach spielst du es ab und prüfst nur noch.
+- Bausteine wie im Videoeditor: Unter dem Bild läuft ein Band mit Tonkurve. Bausteine antippen, an den Kanten in ganzen Sekunden ziehen, teilen, tauschen oder entfernen. Beim Abspielen tippst du an, was gerade beginnt.
+- Du sagst selbst, was wozu gehört: Preinfusion, Kaffee, Milch oder nichts davon. Darüber steht, wie lange jedes zusammen dauert.
+- Drei Wege zur Wahl: mit Video, live mit dem großen Knopf wie bisher oder von Hand ohne Aufnahme. Auch eine reine Tonaufnahme geht. Deine Aufnahme bleibt auf dem Handy, gespeichert werden nur die Bausteine.
+- Stimmen eingetragene Preinfusion und Zeit nicht mit der Aufnahme überein, sagt es die App und übernimmt auf Wunsch die richtigen Werte.
+- Aufgefangenes Wasser wiegen: Nach dem Einmessen trägst du ein, wie viel ohne Siebträger herauskam. Mehr kann das Programm nicht durchschicken. Die Probenreihe zeigt, wie viel davon in deiner Tasse ankommt.
+- Unter „Alle Messungen“ lassen sich auch ältere Messungen Baustein für Baustein ändern.
+- Behoben: Bei 9 s Preinfusion zählte der erste Sprühstoß nicht zur Preinfusion, weil die App zu knapp gerechnet hatte. Deine alten Messungen sind neu gerechnet.
+
+## 0.13.3
+
+- Der Ratgeber ändert jetzt auch die Preinfusion (Pre). Bisher ließ er sie immer, wie sie war. Schmeckt der Kaffee bitter, probiert er sie kürzer, bei sauer länger. Der Kaffee läuft danach genauso lang wie vorher.
+- Ist Pre im Verhältnis zum Kaffee auffällig lang oder kurz und wurde noch nie geändert, ist sie als Erstes dran. Faustregel: davor etwa halb so lang wie der Bezug. Gerechnet wird mit der Zeit, bis der Kaffee wirklich läuft: Feuchtet deine Maschine zweimal an und wartet jedes Mal, werden aus 9 s rund 20 s.
+- Hilft eine Änderung nicht, kommt der Regler dran, der am längsten unverändert blieb: Mahlgrad, Temperatur oder Preinfusion. So dreht sich der Rat nicht mehr im Kreis.
+- Schmeckt der Kaffee zweimal pelzig oder zeigt der Puck wieder Risse, wird länger angefeuchtet, statt noch einmal nur die Vorbereitung zu prüfen.
+- Was Pre bewirkt, steht jetzt in der Erklärung: auf der Theke auf „Preinfusion“ tippen.
+
+## 0.13.2
+
+- Das Portionsrad geht jetzt mit: Kam zweimal hintereinander zu wenig aus der Mühle, steigt der Vorschlag um mindestens eine Raste, bei zu viel sinkt er. Bisher zählten alte Messungen so stark mit wie neue, deshalb blieb er stehen.
+- Luftpausen sind eingerechnet: Verkanten Bohnen, mahlt die Mühle ein, zwei Sekunden fast nur Luft, und es fehlen ein paar Gramm. Aus deinen Messungen lernt die App, wie oft das bei welchem Mahlgrad passiert und wie viel dann fehlt. Je gröber, desto seltener.
+- Beim Wiegen siehst du sofort, was das für das nächste Mal heißt: neue Stellung oder erst einmal abwarten, weil es Zufall sein kann. Dazu steht, was mit und ohne Luftpause herauskommt.
+
+## 0.13.1
+
+- Schritte ausblenden: Unter jedem Schritt steht „Nicht mehr zeigen“. Was du im Schlaf kannst, etwa Andrücken oder Einspannen, kommt dann nicht mehr, auf der Theke und bei Proben. Vertippt? „Rückgängig“ steht gleich auf der nächsten Seite.
+- „Schritte auswählen“ zeigt alle auf einen Blick, mit „Nur das Nötigste“ für Geübte. Du findest es am Anfang jeder Probe und in den Einstellungen. Jede Person hat ihre eigene Auswahl.
+- Nichts geht verloren: Ausgeblendetes Mahlen oder Einstellen kommt von selbst wieder, sobald sich Mahlgrad, Menge oder ein Wert an der Maschine ändert.
+- Neue Reihenfolge: aufheizen, mahlen und wiegen, Siebträger fertig machen, Probentasse leer wiegen, einspannen, Maschine einstellen, starten, Tasse wiegen, probieren. Bei Maschinen mit Kessel wird vor dem Einspannen eingestellt, weil der Kaffee in der heißen Brühgruppe nicht warten soll.
+- Probentasse: Du wiegst sie leer und nach dem Bezug voll, die App rechnet den Kaffee aus. War die letzte Probe vor weniger als einer Stunde, nimmt sie dieselbe Tasse an. Hast du eine feste Probentasse, musst du sie nur einmal leer wiegen.
+- Ist dein letzter Kaffee keine halbe Stunde her, fällt das Aufheizen weg. Mit einem Tipp holst du es zurück.
+- Auch beim Vollautomaten lassen sich Tasse unterstellen und Einstellen ausblenden.
+
+## 0.13.0
+
+- Neu: Kaffeevollautomaten. 131 Geräte von Jura, De'Longhi, Nivona, Siemens, Philips, Gaggia, Saeco, Melitta, Bosch, Krups, WMF, Miele und anderen, alle mit den Angaben aus der Bedienungsanleitung. Fehlt deins, trägst du es selbst ein.
+- Vollautomat auf der Theke: Getränk wählen, dann steht da, was am Gerät einzustellen ist: Stärke, Wasser, Temperatur, Milch und Mahlgrad. Was stehen bleiben kann, ist abgehakt.
+- Schmeckt er nicht? Unter „Assistenten“ probierst du Schritt für Schritt. Puck ändert immer nur eine Sache und wartet nach dem Verstellen des Mahlgrads so viele Getränke ab, wie der Hersteller angibt.
+- Darf der Mahlgrad nur bei laufendem Mahlwerk verstellt werden, steht das groß dabei. Sonst geht das Mahlwerk kaputt.
+- Nennt der Hersteller keine Stufenzahl, sagt die App „eine Stufe stärker“ statt eine Zahl zu erfinden. Zählst du die Stufen am Gerät nach und trägst sie ein, bekommst du genaue Werte.
+- Siebträger und Vollautomat nebeneinander: Hast du beides, schaltest du oben auf der Theke um. Regal, Verlauf, Pflege und Teilen per QR-Code gibt es für beide.
+- Mehr Siebträgermaschinen: 19 neue, jetzt 75, mit Kurzanleitung und bekannten Eigenheiten. Dazu 5 neue Mühlen, jetzt 78.
+- Deutlich schneller, vor allem mit vielen Proben: Der Verlauf öffnet sich sofort, und Tippen, Suchen und Speichern ruckeln nicht mehr.
+- Große Schrift: Wer am Handy die Schrift vergrößert hat, sieht keine übereinander liegenden oder abgeschnittenen Texte mehr. Kleine Links lassen sich leichter treffen.
+- Mehr Sicherheit für deine Daten: Spielst du eine Sicherung ein, bleibt der vorige Stand aufgehoben und lässt sich zurückholen. Kann die App den gespeicherten Stand einmal nicht lesen, legt sie ihn beiseite, statt ihn zu überschreiben.
+- Kein Einfrieren mehr: Geht auf einer Seite etwas schief, sagt Puck Bescheid und der Rest der App bleibt bedienbar.
+
+## 0.12.2
+
+- Theke nur noch zum Zubereiten: Du wählst Bohne und Getränk und bekommst die Anleitung mit allen Einstellungen, als Profi nur die Werte. Bewerten kannst du danach, musst du aber nicht. Am Rezept ändert das nichts.
+- Klare Ansage statt Rechenrätsel: Die Werte stehen getrennt unter „An der Mühle“ und „An der Maschine“. Dort steht groß die Maschinenzeit, zum Beispiel „32 s, Maschinenzeit für 21 s Bezug“, und mit welcher Taste du startest.
+- Alle Einstell- und Testhilfen liegen jetzt unter „Assistenten“. „Kaffee einstellen“ führt Schritt für Schritt: mahlen, eintragen was die Mühle ausgegeben hat, vorbereiten, starten, wiegen, probieren. Danach kommt der Rat.
+- Keine Stoppuhr mehr beim Zubereiten: Eine Anzeige läuft mit und zeigt, was die Maschine gerade macht, mit jedem eingemessenen Stoß und jeder Pause. Nur bei Maschinen, die nicht nach Zeit stoppen, tippst du in der Probe auf „Gestoppt“.
+- Messungen der Mühle stehen jetzt direkt bei der Mühle und unter „Alle Messungen“. Antippen, dann ändern oder löschen.
+- Verstellst du unter „Anpassen“ die Preinfusion, wandert die Maschinenzeit mit, genau wie an der Maschine.
+- Puck-Kontrolle: Stößt der Kaffee schon an der Dusche an, rät die App bei einem ausgespülten Ring nicht mehr zu mehr Kaffee. Die Münzprobe für den Abstand steht jetzt auch beim Ring.
+- Einmessen: „Kaffee“ ist jetzt wirklich nur noch der Kaffee. Sprühstoß, Wasserstoß und Pumpe sind eigene Schritte, die du hinzufügst, verschiebst oder entfernst.
+- Bei jedem Stoß drückst du am Beginn und am Ende. So kennt die App die Länge jedes Stoßes und zeigt, wie lange insgesamt Wasser lief, Nachlauf eingeschlossen.
+- Web-Version: Deine Daten liegen jetzt in deinem Claude-Konto. Handy und PC zeigen denselben Stand, die Daten der Android-App übernimmst du mit einer Sicherungsdatei.
+- Anleitungen mit Bild: Jeder Schritt zeigt den gemeinten Knopf. Für die Patbrela CM010 ist das ganze Bedienfeld gezeichnet, für andere Maschinen gibt es ein Schema der Teile.
+- Milch und Kaffee bestehen jetzt selbst aus Bausteinen: Nachlauf, Pumpe noch einmal und Pause lassen sich darin frei zusammenstellen. Für die Milch der Patbrela CM010 ist der Ablauf voreingestellt.
+- Neu unter Assistenten: „Alle Messungen“ zeigt alles Gemessene an einem Ort. Jede Zeit und jeder Wert lässt sich von Hand ändern oder löschen.
+- Du wiegst in Gramm, das Ergebnis steht in ml, immer mit einer Nachkommastelle.
+- Beim Stoppen wird deine Reaktionszeit abgezogen und auf ganze Sekunden gerundet. Auch alle anderen Zeiten stehen jetzt in ganzen Sekunden. Nur der Start zählt sofort, weil du ihn gleichzeitig mit der Maschine drückst.
+- Die Frage, wie das Wasser in der Preinfusion kommt, entfällt dafür. Bereits angelegte Abläufe werden umgeschrieben, Messungen bleiben erhalten.
+- Korrigiert: Kommt der zweite Sprühstoß erst nach 3 Sekunden, zählen jetzt trotzdem beide zur Preinfusion. Schon gespeicherte Messungen werden neu gedeutet.
+- Korrigiert: Beim ersten Einmessen ohne Preinfusion schlägt die App die Zeit vor, die ohne Preinfusion gilt, also zum Beispiel 20 statt 38 Sekunden.
+- Neue bekannte Macke der Patbrela CM010: Bei Drip springt die Zeit mit Minus immer auf 205 Sekunden. Der Hinweis mit Lösung steht unter „Bekannte Macken“, im Merkzettel und beim Einmessen.
+- Mühlen mit Portionsrad: Die App nennt jetzt immer auch die passende Stellung am Portionsrad, zuerst geschätzt, nach dem ersten Wiegen gerechnet. Sie steht auf der Theke, beim Mahlen, unter „Werte ändern“ und im Rat danach.
+- Puck denkt neu über deine Proben nach: Erst muss die Menge in der Tasse stimmen, vorher zählt der Geschmack nicht.
+- Probenreihe bei Maschinen, die nach Zeit stoppen: Ausgehend von deiner besten Probe ändert sich erst nur die Zeit, falls nötig einmal nur der Mahlgrad. Daraus folgt eine neue 0-Probe, danach geht es um den Geschmack.
+- Doppelwandige Körbe: Dort bestimmt die Zeit die Menge, nicht der Mahlgrad. Beim Geschmack wandert die Zeit mit, damit die Menge gleich bleibt.
+- „Mein Rat“ zeigt deine letzten Proben nebeneinander und was eine Sekunde oder ein Schritt am Mahlgrad in Gramm ausmacht. Passt ein altes Rezept nicht zu deinen Proben, sagt Puck das auf der Theke, und der Assistent schlägt ein besseres vor.
+- Hat eine Änderung beim Geschmack geholfen, geht es in diese Richtung weiter.
+- Neue Bohnen beginnen bei doppelwandigen Körben gleich mit einer Zeit, die zu Pumpe und Korb passt.
+- Feiner gemahlen gibt eine Mühle mit Portionsrad weniger aus. Das rechnet die App jetzt mit.
+- Puck-Kontrolle: Nach dem Probieren kannst du antippen, wie der ausgeklopfte Kaffee aussah, zum Beispiel ein ausgespülter Ring, Krater, Risse oder stehendes Wasser. Puck sagt dir, was harmlos ist und was hilft.
+- Hat sich das Wasser eingegraben, wird erst die Störung behoben und nicht am Rezept gedreht. Beim nächsten Zubereiten erinnert dich die Anleitung daran.
+
 ## 0.12.1
 
 - Korrektur zu 0.12.0: Eine ältere Messung mit langer Preinfusion wird jetzt richtig auf eine kürzere umgerechnet.
