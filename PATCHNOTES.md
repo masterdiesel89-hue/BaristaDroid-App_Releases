@@ -1,5 +1,15 @@
 # Patchnotes
 
+## 0.14.9
+
+- Bohnen haben jetzt Packungsbilder, damit du sie im Laden wiederfindest. Bei 81 Sorten ist es ein echtes Foto, bei gut 550 weiteren ist die Packung in ihren Farben nachgezeichnet.
+- Neue Ansicht „Packungen“ im Shopping bei den Bohnen: Packung an Packung wie im Regal, darunter Marke, Sorte und Kilopreis.
+- Neuer Filter „Welche Farbe hat die Packung?“. Mit dem Laden zusammen findest du so auch einen Kaffee, von dem du nur die Farbe weißt.
+- Bei jeder Sorte steht „So erkennst du sie“, zum Beispiel „Schwarze Packung, beiges Feld“, dazu ein Link zu Bildern im Netz.
+- Kenne ich die Packung nicht, siehst du ein Fragezeichen statt einer geratenen Tüte. Mit „Packung fotografieren“ kannst du dein eigenes Foto nehmen. Es bleibt auf deinem Gerät.
+- Schlägst du einen unbekannten Strichcode online nach, erscheint auch das Foto der Packung, wenn es eins gibt.
+- Die Fotos stammen von Freiwilligen bei Open Food Facts. Fotos, die ein älteres Design zeigen als der Handel, habe ich weggelassen. Bilder der Händler sind nicht in der App, sie sind geschützt.
+
 ## 0.14.8
 
 - Shopping ist klarer gegliedert. Oben wählst du den Bereich: Maschinen, Mühlen, Bohnen oder Zubehör. Der gewählte Reiter geht in die Seite über.
