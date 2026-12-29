@@ -1,15 +1,15 @@
 {
-  "version": "0.15.0",
-  "code": 42,
-  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.15.0.apk",
-  "sha256": "fdedd850880c7558eade4d4bc50ff9fcefca4266bd3c48baca8cfcdc9abaf52c",
-  "size": 6540561,
+  "version": "0.16.0",
+  "code": 43,
+  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.16.0.apk",
+  "sha256": "fceb268615833bc50ac2d9bfd2e0975941c601fc8398e3ef45da88b9cd37965c",
+  "size": 8274797,
   "date": "2026-12-29",
   "notes": [
-    "Packungen sehen jetzt aus wie im Regal: Bei 702 Sorten ist die Vorderseite flach nachgezeichnet, mit Markennamen, Sorte, Farben und Motiv. Vorher waren es nur Farbflächen. Dazu kommen wie bisher 81 echte Fotos.",
-    "148 Sorten, deren Packung ich vorher nicht kannte, haben jetzt ein Bild, zum Beispiel von Gut & Günstig, Caffeciao, Jacobs, Eilles, L’OR und Mövenpick.",
-    "Bei 93 Sorten habe ich keine verlässliche Vorlage gefunden. Dort stehen die Marke und ein Fragezeichen, darunter andere Packungen derselben Marke, wenn ich welche kenne. So weißt du, wonach du ungefähr schauen musst.",
-    "Die Zeichnungen sind vereinfacht. Logos und kleine Schrift sind nicht nachgebaut, und das Design im Laden kann sich ändern. Mit „Packung fotografieren“ kannst du jederzeit dein eigenes Bild nehmen.",
-    "Limitierte Sorten sind besser gekennzeichnet, zum Beispiel Eduscho Lieblingsbohnen Vollmundig, Dallmayr La Dolce Vita und Mövenpick Aroma del Sol."
+    "Alle Packungen sehen jetzt gleich gemacht aus: In Listen, Vergleich und Regal steht überall die gezeichnete Vorderseite. Echte Fotos gibt es nur noch auf der Seite der Sorte, vorher war beides gemischt.",
+    "Die Zeichnungen sind viel genauer. Ich gleiche gerade das ganze Sortiment mit scharfen Bildern der echten Packungen ab: Schriftart, Farben, Aufteilung und Motiv. 567 Sorten sind fertig, darunter die meisten Supermarktmarken. Die übrigen folgen und zeigen bis dahin die bisherige Zeichnung.",
+    "Tippst du auf der Seite einer Sorte auf die Packung, siehst du die Vorderseite bildschirmgroß. Wenn es ein echtes Foto gibt, kannst du dort umschalten.",
+    "38 Sorten, deren Packung ich vorher nicht kannte, haben jetzt ein Bild, zum Beispiel von Cafèt (Netto), Bellarom, Barissimo, De’Longhi, Delta und Eilles. Bei 55 Sorten steht noch das Fragezeichen.",
+    "Farbfilter und Beschreibung („Orange Packung, unten schwarz“) richten sich nach den neuen Zeichnungen, gut 70 Sorten sind korrigiert."
   ]
 }

@@ -1,5 +1,13 @@
 # Patchnotes
 
+## 0.16.0
+
+- Alle Packungen sehen jetzt gleich gemacht aus: In Listen, Vergleich und Regal steht überall die gezeichnete Vorderseite. Echte Fotos gibt es nur noch auf der Seite der Sorte, vorher war beides gemischt.
+- Die Zeichnungen sind viel genauer. Ich gleiche gerade das ganze Sortiment mit scharfen Bildern der echten Packungen ab: Schriftart, Farben, Aufteilung und Motiv. 567 Sorten sind fertig, darunter die meisten Supermarktmarken. Die übrigen folgen und zeigen bis dahin die bisherige Zeichnung.
+- Tippst du auf der Seite einer Sorte auf die Packung, siehst du die Vorderseite bildschirmgroß. Wenn es ein echtes Foto gibt, kannst du dort umschalten.
+- 38 Sorten, deren Packung ich vorher nicht kannte, haben jetzt ein Bild, zum Beispiel von Cafèt (Netto), Bellarom, Barissimo, De’Longhi, Delta und Eilles. Bei 55 Sorten steht noch das Fragezeichen.
+- Farbfilter und Beschreibung („Orange Packung, unten schwarz“) richten sich nach den neuen Zeichnungen, gut 70 Sorten sind korrigiert.
+
 ## 0.15.0
 
 - Packungen sehen jetzt aus wie im Regal: Bei 702 Sorten ist die Vorderseite flach nachgezeichnet, mit Markennamen, Sorte, Farben und Motiv. Vorher waren es nur Farbflächen. Dazu kommen wie bisher 81 echte Fotos.
