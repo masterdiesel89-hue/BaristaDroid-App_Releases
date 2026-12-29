@@ -1,5 +1,13 @@
 # Patchnotes
 
+## 0.15.0
+
+- Packungen sehen jetzt aus wie im Regal: Bei 702 Sorten ist die Vorderseite flach nachgezeichnet, mit Markennamen, Sorte, Farben und Motiv. Vorher waren es nur Farbflächen. Dazu kommen wie bisher 81 echte Fotos.
+- 148 Sorten, deren Packung ich vorher nicht kannte, haben jetzt ein Bild, zum Beispiel von Gut & Günstig, Caffeciao, Jacobs, Eilles, L’OR und Mövenpick.
+- Bei 93 Sorten habe ich keine verlässliche Vorlage gefunden. Dort stehen die Marke und ein Fragezeichen, darunter andere Packungen derselben Marke, wenn ich welche kenne. So weißt du, wonach du ungefähr schauen musst.
+- Die Zeichnungen sind vereinfacht. Logos und kleine Schrift sind nicht nachgebaut, und das Design im Laden kann sich ändern. Mit „Packung fotografieren“ kannst du jederzeit dein eigenes Bild nehmen.
+- Limitierte Sorten sind besser gekennzeichnet, zum Beispiel Eduscho Lieblingsbohnen Vollmundig, Dallmayr La Dolce Vita und Mövenpick Aroma del Sol.
+
 ## 0.14.9
 
 - Bohnen haben jetzt Packungsbilder, damit du sie im Laden wiederfindest. Bei 81 Sorten ist es ein echtes Foto, bei gut 550 weiteren ist die Packung in ihren Farben nachgezeichnet.
