@@ -1,5 +1,12 @@
 # Patchnotes
 
+## 0.16.1
+
+- Das ganze Sortiment ist abgeglichen: 797 von 877 Sorten sind nach scharfen Bildern der echten Packung neu gezeichnet, jetzt auch die kleineren Röster. Wo ich kein sicheres Bild gefunden habe, bleibt die alte Zeichnung, bei 53 Sorten steht ein Fragezeichen.
+- Neu bei Lidl: Der Bio-Kaffee heißt jetzt Fairglobe statt Bellarom. „Fairer Bio Caffè Crema“ (gelb) und „Fairer Bio Espresso“ (schwarz) sind mit Packung und Preis eingetragen, die Caffè Crema auch mit Strichcode.
+- Heißt eine Sorte auf der Packung anders oder hieß sie früher anders, steht das jetzt auf ihrer Seite. Die Suche findet beide Namen, zum Beispiel „Rondo Original“ und „Rondo Melange“.
+- Vier Bellarom-Preise sind auf den Stand der Lidl-Preissenkung vom November gebracht.
+
 ## 0.16.0
 
 - Alle Packungen sehen jetzt gleich gemacht aus: In Listen, Vergleich und Regal steht überall die gezeichnete Vorderseite. Echte Fotos gibt es nur noch auf der Seite der Sorte, vorher war beides gemischt.

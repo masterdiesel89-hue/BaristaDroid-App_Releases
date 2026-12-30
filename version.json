@@ -1,15 +1,14 @@
 {
-  "version": "0.16.0",
-  "code": 43,
-  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.16.0.apk",
-  "sha256": "fceb268615833bc50ac2d9bfd2e0975941c601fc8398e3ef45da88b9cd37965c",
-  "size": 8274797,
-  "date": "2026-12-29",
+  "version": "0.16.1",
+  "code": 44,
+  "url": "https://raw.githubusercontent.com/masterdiesel89-hue/BaristaDroid-App_Releases/main/BaristaDroid-0.16.1.apk",
+  "sha256": "9266727dc23ce182ed19fa223790821e866a1d0cfb9311a89e49dfabaf1072e7",
+  "size": 7287314,
+  "date": "2026-12-30",
   "notes": [
-    "Alle Packungen sehen jetzt gleich gemacht aus: In Listen, Vergleich und Regal steht überall die gezeichnete Vorderseite. Echte Fotos gibt es nur noch auf der Seite der Sorte, vorher war beides gemischt.",
-    "Die Zeichnungen sind viel genauer. Ich gleiche gerade das ganze Sortiment mit scharfen Bildern der echten Packungen ab: Schriftart, Farben, Aufteilung und Motiv. 567 Sorten sind fertig, darunter die meisten Supermarktmarken. Die übrigen folgen und zeigen bis dahin die bisherige Zeichnung.",
-    "Tippst du auf der Seite einer Sorte auf die Packung, siehst du die Vorderseite bildschirmgroß. Wenn es ein echtes Foto gibt, kannst du dort umschalten.",
-    "38 Sorten, deren Packung ich vorher nicht kannte, haben jetzt ein Bild, zum Beispiel von Cafèt (Netto), Bellarom, Barissimo, De’Longhi, Delta und Eilles. Bei 55 Sorten steht noch das Fragezeichen.",
-    "Farbfilter und Beschreibung („Orange Packung, unten schwarz“) richten sich nach den neuen Zeichnungen, gut 70 Sorten sind korrigiert."
+    "Das ganze Sortiment ist abgeglichen: 797 von 877 Sorten sind nach scharfen Bildern der echten Packung neu gezeichnet, jetzt auch die kleineren Röster. Wo ich kein sicheres Bild gefunden habe, bleibt die alte Zeichnung, bei 53 Sorten steht ein Fragezeichen.",
+    "Neu bei Lidl: Der Bio-Kaffee heißt jetzt Fairglobe statt Bellarom. „Fairer Bio Caffè Crema“ (gelb) und „Fairer Bio Espresso“ (schwarz) sind mit Packung und Preis eingetragen, die Caffè Crema auch mit Strichcode.",
+    "Heißt eine Sorte auf der Packung anders oder hieß sie früher anders, steht das jetzt auf ihrer Seite. Die Suche findet beide Namen, zum Beispiel „Rondo Original“ und „Rondo Melange“.",
+    "Vier Bellarom-Preise sind auf den Stand der Lidl-Preissenkung vom November gebracht."
   ]
 }
